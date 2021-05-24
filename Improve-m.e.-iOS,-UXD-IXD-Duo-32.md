@@ -82,13 +82,13 @@ Before anything else we had to start with the first phase of design thinking: Th
 The first thing that we tapped into was creating empathy maps for both of our personas.
 
 <img src="https://cdn.discordapp.com/attachments/414401040591618064/846408957689856000/SimonMap.JPG" width="665" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/414401040591618064/846410615575937114/JohnMap.jpg" width="665" height="468">
 
 After creating the empathy maps, we were able to easily identify the emotional state, the thoughts, the goals, and actions of both of our personas. However, since we are working for static personas and some of the information is quite vague, we decided to extend our understanding of our target audience by conducting an imaginary interview where we listed questions that our personas would ask in different phases and stick them with different emotions that the persona would feel in those situations.
 
 ![](https://cdn.discordapp.com/attachments/414401040591618064/846409705421275227/SimonExp.JPG)
-##
+
 ![](https://cdn.discordapp.com/attachments/414401040591618064/846409719207297024/JohnExp.JPG)
 
 With all that in mind we had a decent understanding of our personas&#39; needs, constraints and wishes. This let us continue on with the next stage of Design Thinking, which is the Define phase.
@@ -99,7 +99,7 @@ With all that in mind we had a decent understanding of our personas&#39; needs, 
 During the define phase we reviewed the information that we gathered beforehand in the Empathy phase with the goal in mind to define the core problems that we were able to identify. To begin with we listed off the needs of our personas trying to find if there are any constraints. To make it easier for us we placed our target audience in the so-called experience journeys.
 
 ![](https://cdn.discordapp.com/attachments/414401040591618064/846410403008610345/SimonJourney.JPG)
-##
+
 ![](https://cdn.discordapp.com/attachments/414401040591618064/846410416429989888/JohnJourney.JPG)
 
 Our main goal with those experience journeys was to put the personas in a given scenario where we could easily discover the constraints that would later develop into the problem statements for our project. Based on the images shown above and the information gathered in the previous phase we came to the couple of conclusions for each of the personas.
@@ -116,16 +116,16 @@ Ambitious corporate warrior John:
 - John strives for improvement in his career because he wants the best for his family.
 - John constantly is looking for people who could help him in any way.
 
-_Statement:_
+### ****Statement:****
 
 With all that in mind we started thinking of how we can create something that&#39;s easy to use, saves you time while working and at the same time is cost efficient.
 
-_Big Idea:_
+### ****Big Idea:****
 
 On-the-go solution for keeping record of your overall company expenses, your business contacts
 and their respective charges.
 
-##
+
 ## **Ideation Phase**
 
 The next stage of Design Thinking is the Ideation phase. This is the process of translating the different opportunities/problems into possible solutions. For this project we listed off questions that we tried answering with possible solutions that suit the needs of our target audience.
@@ -159,13 +159,13 @@ How can we use the capabilities of mobile devices to our advantage?
 - Usage of augmented reality for on-the-spot business reviews
 - Use connectivity with 3-rd party software
 
-##
+
 ## **Prototype Phase**
 
 By following the different stages of Design Thinking, the next on the line is the prototype phase. This phase is mostly concerned by translating the different ideas from the previous stage into sketches, wire-frames, and mock-ups.
 
 <img src="https://cdn.discordapp.com/attachments/815184057923010593/844881982806294528/unknown.png" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/815184057923010593/844882090654564372/unknown.png" width="661" height="468">
 
 ## First iteration of our prototype
@@ -173,25 +173,25 @@ By following the different stages of Design Thinking, the next on the line is th
 We started off by going over some of the prototypes of the idea we had for the last block. At first, we felt confident that we could adapt the old concept and evolve it in some new ways. However, after discussing the feedback from the project we realized that the application we were thinking of did not have a strong basis. After realizing this, we went back to the drawing board again and started with the different stages of Design Thinking from scratch. This is where we started prototyping an idea of a tool that would allow users to use pre-made templates for their invoices/bills.
 
 <img src="https://cdn.discordapp.com/attachments/414401040591618064/846411768741494814/image0.jpg" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/414401040591618064/846411770977452042/image1.jpg" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/414401040591618064/846411773962879026/image2.jpg" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/414401040591618064/846411777716650055/image3.jpg" width="661" height="468">
 
-##
+
 
 ## Second iteration of Paper Prototype:
 
 After getting extensive feedback on the previous design, we concluded that the idea of allowing users to generate official documents on the move was mostly fitting the desktop environment. However, for this project we are interested in developing a mobile application, which is more suitable for our target audience. However, we were allowed to base our new concept on an idea that would work with the integration of a desktop application. Furthermore, we created the new prototype to give the users the ability to only review already sent official documents from the desktop app in their mobile environment, but to be also able to interact with their contacts, whether it is for sending them a reminder of an unpaid bill or redirect an invoice to them.
 
 <img src="https://cdn.discordapp.com/attachments/815184191645286421/844135907429711872/image0.jpg" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/815184191645286421/844135907733143573/image1.jpg" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/815184191645286421/844135908021895168/image2.jpg" width="661" height="468">
-##
+
 <img src="https://cdn.discordapp.com/attachments/815184191645286421/844135908340924486/image3.jpg" width="661" height="468">
 
 ## Third iteration of High-Fidelity Prototype:
