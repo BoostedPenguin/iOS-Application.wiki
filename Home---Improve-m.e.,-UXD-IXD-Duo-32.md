@@ -2,6 +2,8 @@
 
 # Video Presentation
 
+https://onedrive.live.com/?authkey=%21AGmf7LY35KOVSLU&cid=D25E3AABFBD442D5&id=D25E3AABFBD442D5%2110752&parId=D25E3AABFBD442D5%219934&o=OneUp
+
 ## **Overview**
 
 For the third block of Smart Mobile, we are supposed to continue working with the already introduced to us concept of Design Thinking. Moreover, the personas for whom we have to develop the application are also the same. The main goal of this is for us to deepen our understanding of Design Thinking and properly apply it so that we get a clear view of our personas, how they feel, their challenges, needs and goals.
