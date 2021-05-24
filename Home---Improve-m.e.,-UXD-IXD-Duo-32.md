@@ -4,6 +4,19 @@ In this wiki page you can find the document of duo 32 for the Improve m.e. proje
 
 The code for the project can be reviewed in the <>code section of this repository.
 
+##### Table of Contents  
+1. [Video Presentation](#Video-Presentation)  
+2. [Overview](#Overview)
+3. [Personas](#Personas)
+4. [Empathy Phase](#Empathy-Phase)
+5. [Define Phase](#Define-Phase)
+6. [Ideation Phase](#Ideation-Phase)
+7. [Prototype Phase](#Prototype-Phase)
+8. [Testing Phase](#Testing-Phase)
+
+   
+<a name="headers"/>
+
 # Video Presentation
 
 https://onedrive.live.com/?authkey=%21AGmf7LY35KOVSLU&cid=D25E3AABFBD442D5&id=D25E3AABFBD442D5%2110752&parId=D25E3AABFBD442D5%219934&o=OneUp
