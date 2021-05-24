@@ -1,4 +1,8 @@
 # Design Thinking and User Personas
+In this wiki page you can find the document of duo 32 for the Improve m.e. project.
+
+
+The code for the project can be reviewed in the <>code section of this repository.
 
 # Video Presentation
 
