@@ -8,7 +8,7 @@ The code for the project can be reviewed in the <>code section of this repositor
 1. [Video Presentation](#Video-Presentation)  
 2. [Overview](#Overview)
 3. [Personas](#Personas)
-4. [Empathy Phase](#Empathy-Phase)
+4. [Empathize Phase](#Empathize-Phase)
 5. [Define Phase](#Define-Phase)
 6. [Ideation Phase](#Ideation-Phase)
 7. [Prototype Phase](#Prototype-Phase)
@@ -96,9 +96,9 @@ In the previous block we had to choose a topic on which to base off our applicat
 
 ## **Design Thinking Phases:**
 
-## Empathy Phase
+## Empathize Phase
 
-Before anything else we had to start with the first phase of design thinking: The empathy phase. The main goal of this phase is to gain empathic understanding of the personas for whom we had to develop the application. To accomplish that we dived into couple of different concepts that helped us understand better the struggles and goals of our personas.
+Before anything else we had to start with the first phase of design thinking: The empathize phase. The main goal of this phase is to gain empathic understanding of the personas for whom we had to develop the application. To accomplish that we dived into couple of different concepts that helped us understand better the struggles and goals of our personas.
 
 The first thing that we tapped into was creating empathy maps for both of our personas.
 
@@ -117,7 +117,7 @@ With all that in mind we had a decent understanding of our personas&#39; needs, 
 ##
 ## **Define Phase**
 
-During the define phase we reviewed the information that we gathered beforehand in the Empathy phase with the goal in mind to define the core problems that we were able to identify. To begin with we listed off the needs of our personas trying to find if there are any constraints. To make it easier for us we placed our target audience in the so-called experience journeys.
+During the define phase we reviewed the information that we gathered beforehand in the Empathize phase with the goal in mind to define the core problems that we were able to identify. To begin with we listed off the needs of our personas trying to find if there are any constraints. To make it easier for us we placed our target audience in the so-called experience journeys.
 
 ![](https://cdn.discordapp.com/attachments/414401040591618064/846410403008610345/SimonJourney.JPG)
 
